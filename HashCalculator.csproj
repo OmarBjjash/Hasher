@@ -13,12 +13,13 @@
     <AssemblyTitle>Hasher</AssemblyTitle>
     <ApplicationIcon>icon.ico</ApplicationIcon>
 
-    <!-- Publish settings (self-contained single file) -->
+    <!-- Publish settings (portable single file, compressed) -->
     <RuntimeIdentifier>win-x64</RuntimeIdentifier>
     <SelfContained>true</SelfContained>
     <PublishSingleFile>true</PublishSingleFile>
     <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
-    <PublishReadyToRun>true</PublishReadyToRun>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <PublishReadyToRun>false</PublishReadyToRun>
     <DebugType>none</DebugType>
   </PropertyGroup>
 
