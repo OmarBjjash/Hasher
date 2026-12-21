@@ -1,0 +1,80 @@
+# ── Build output ─────────────────────────────────────────────
+bin/
+obj/
+publish/
+out/
+
+# ── IDE / editor folders ─────────────────────────────────────
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── User-specific project settings ───────────────────────────
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+
+# ── MSBuild / NuGet ──────────────────────────────────────────
+*.rsuser
+*.nupkg
+*.snupkg
+*.cache
+project.lock.json
+project.fragment.lock.json
+artifacts/
+packages/
+!packages/build/
+
+# ── Publish / packaging artifacts ────────────────────────────
+*.publishproj
+*.publishsettings
+Publish/
+*.zip
+*.7z
+
+# ── Logs & dumps ─────────────────────────────────────────────
+*.log
+*.tlog
+*.trx
+logs/
+crashdump*
+core
+*.dmp
+
+# ── Generated / temporary files ──────────────────────────────
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.~*
+
+# ── Test output ──────────────────────────────────────────────
+TestResults/
+[Tt]est[Rr]esult*/
+coverage*.json
+coverage*.xml
+*.coverage
+*.coveragexml
+
+# ── OS junk ──────────────────────────────────────────────────
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# ── Secrets / local config (in case you add any) ─────────────
+appsettings.Development.json
+*.secret
+.env
+.env.local
